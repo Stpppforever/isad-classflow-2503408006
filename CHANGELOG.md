@@ -1,10 +1,9 @@
 # 更新日志
 
-## 未发布
 ### 改动文件
 - classflow.js：移除 showStats 遗留 console.log 调试输出
 - .gitignore：排除 vendor/、选课名单.json、.DS_Store
-- 05-实施成果/验证记录.md：记录本次清理与验证
+- 05-实施成果.md：记录本次清理与验证
 - 其余项目文件：首次纳入 Git 管理
 
 ### 改动原因
@@ -16,7 +15,16 @@
 - node --check classflow.js：无报错
 - node --check classflow-cloud.js：无报错
 - grep -n "showStats questions" classflow.js：无输出
-- 名单导入、考勤标记、上传、弹幕、练习页面回归：待补测
+- 名单导入、考勤标记、上传、弹幕、练习页面回归
+- <img width="1440" height="900" alt="commit" src="https://github.com/user-attachments/assets/86624afb-3c81-490e-bba4-578c322a1eaf" />
+<img width="1440" height="900" alt="nomingwen" src="https://github.com/user-attachments/assets/db8f87f6-c841-4019-84f6-d42202408920" />
+<img width="1440" height="900" alt="kouling1" src="https://github.com/user-attachments/assets/71ecfb72-f8df-4f04-a3d5-811b4b0fbc73" />
+<img width="1440" height="900" alt="kouling2" src="https://github.com/user-attachments/assets/d03c23ba-bd0f-4e0a-88df-bf6b96353a5b" />
+<img width="1440" height="900" alt="cloud 17" src="https://github.com/user-attachments/assets/19a6cf74-e956-4a30-8ac3-17142ee40a38" />
+<img width="1440" height="900" alt="cloud 84-100" src="https://github.com/user-attachments/assets/d9435ec8-edcc-4fea-96c9-522fc47f678b" />
+<img width="1440" height="900" alt="classflow 883-902" src="https://github.com/user-attachments/assets/544ff3a7-ed01-4cd8-8cf7-029352912183" />
+<img width="1440" height="900" alt="classflow 540" src="https://github.com/user-attachments/assets/a6023521-280e-4b5a-a8eb-44c502cfacb8" />
+
 
 ## 过程化课堂数据留存约定
 - 路径：05-实施成果/
